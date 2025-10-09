@@ -36,6 +36,8 @@ Containerisation -- Docker + Docker Compose
 
 
 ### Project Structure
+
+```bash
 workflow_automation_dashboard/
 ├── backend/
 │   ├── core/                # Database and config setup
@@ -55,6 +57,7 @@ workflow_automation_dashboard/
 │
 ├── docker-compose.yml
 └── README.md
+```
 
 ### Setup Guide
 1: Clone the Repository
@@ -95,4 +98,3 @@ npm run dev
 	•	Support interval- and date-based scheduling
 	•	Add webhook endpoints for external triggers
 	•	UI to create and edit automations directly from the dashboard
-
