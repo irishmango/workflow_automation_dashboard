@@ -1,4 +1,4 @@
-from sqlalchemy import Column, Integer, String, JSON, DateTime, func
+from sqlalchemy import Column, Integer, String, JSON, DateTime, func, Boolean  # ← added Boolean
 from core.database import Base
 
 class Automation(Base):
@@ -9,4 +9,6 @@ class Automation(Base):
     trigger = Column(String, nullable=False)
     action = Column(String, nullable=False)
     config = Column(JSON, nullable=True)
+    schedule_cron = Column(String, nullable=True)          
+    enabled = Column(Boolean, nullable=False, default=True) 
     created_at = Column(DateTime(timezone=True), server_default=func.now())

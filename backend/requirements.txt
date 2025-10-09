@@ -3,4 +3,8 @@ uvicorn[standard]
 sqlalchemy
 asyncpg
 pydantic
+aiohttp
 python-dotenv
+APScheduler
+alembic
+psycopg2-binary
