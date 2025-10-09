@@ -1,28 +1,28 @@
+# Env & secrets
+.env
+*.env
+backend/.env
+frontend/.env
+
 # Python
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-env/
-venv/
-.env
+.venv/
+.envrc
+pytest_cache/
+.coverage
 
-# Node / React
-node_modules/
-dist/
-*.log
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
 
-# Docker
-*.pid
-*.db
-*.sqlite
-postgres_data/
-__pycache__/
-
-# IDE
+# OS/editor
+.DS_Store
 .vscode/
 .idea/
 
-# OS
-.DS_Store
-Thumbs.db
+# Docker/DB
+*.local.*
+*.override.yml
+data/
