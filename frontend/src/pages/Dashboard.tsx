@@ -6,7 +6,13 @@ const Dashboard: React.FC = () => {
 
     const load = () =>
         api.get<Automation[]>("/automations/")
-            .then(res => setAutomations(res.data));
+            .then(res => {
+                console.log("automations from API:", res.data);
+                setAutomations(res.data);
+            })
+            .catch(err => {
+                console.error("GET /automations/ failed", err);
+            });
 
     useEffect(() => { load().catch(console.error); }, []);
 

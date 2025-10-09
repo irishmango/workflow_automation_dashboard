@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-    baseURL: "http://localhost:8000", // backend in Docker
+    baseURL: "http://localhost:8000", // Docker backend
 });
 
 export default api;
